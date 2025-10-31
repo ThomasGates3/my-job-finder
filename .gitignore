@@ -1,0 +1,108 @@
+# Environment variables
+.env
+.env.local
+.env.*.local
+.env.dev
+.env.prod
+.env.production
+.env.secret
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+yarn.lock
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Terraform
+terraform/.terraform/
+terraform/.terraform.lock.hcl
+terraform/terraform.tfvars
+terraform/terraform.tfvars.json
+*.tfstate
+*.tfstate.*
+override.tf
+override.tf.json
+
+# AWS
+.aws/
+aws_credentials
+
+# Secrets
+*.key
+*.pem
+credentials.json
+secrets.json
+.docker/config.json
+
+# Local development
+.claude.local.md
+CLAUDE.local.md
+.env.example (should NOT be in .gitignore - it's template only)
+
+# Build artifacts
+.next/
+out/
+.cache/
+.coverage/
+htmlcov/
+
+# Test coverage
+coverage/
+.nyc_output/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project-specific
+temp/
+tmp/
